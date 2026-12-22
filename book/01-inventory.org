@@ -37,11 +37,11 @@ And we can express the fact that the teabag is a member of \(S\) as follows:
 
 Adventure games have a concept known as /inventory/ - it basically means the stuff you're currently carrying and/or able to use. In Philosopher's Quest the player starts the game without any items in their inventory.
 
-#+begin_example
+#+begin_src text
 :INV
 
 You're not holding anything.
-#+end_example
+#+end_src
 
 This introduces us to another important idea in set theory - the empty set. Let's assign the letter I to the set of items that represents our inventory. There currently aren't any items in the inventory, so the set I is an empty set. The symbol for empty set is \(\varnothing\). This one has a story behind it too. It might look like a zero, which helps, given that it means a set with 0 items in it, but it actually comes from Norwegian! In Norwegian, the letter Ø is the 28th letter of the alphabet. It sounds like the eu sound in the French word /deux/ or the ö in the German word /schön/. Amusingly the IPA representation is /øː/ which is delightfully self-referential. Anyway, the story goes that the French mathematician André Weil introduced it in 1939. Some years later his daughter learned  the symbol at school, but didn't know it was her own father who had been responsible for its adoption in the mathematical world, and was suitably impressed when her father told her its origin!
 
