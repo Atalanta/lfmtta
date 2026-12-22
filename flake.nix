@@ -8,12 +8,16 @@
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  outputs = { nixpkgs, org-to-markua, ... }:
+  outputs = { self, nixpkgs, org-to-markua, ... }:
     let
       systems = [ "x86_64-linux" "aarch64-darwin" ];
       forAllSystems = f: nixpkgs.lib.genAttrs systems (system:
         f system nixpkgs.legacyPackages.${system});
     in {
+      checks = forAllSystems (system: pkgs: {
+        manuscript = self.packages.${system}.manuscript;
+      });
+
       devShells = forAllSystems (system: pkgs: {
         default = pkgs.mkShell {
           packages = [
