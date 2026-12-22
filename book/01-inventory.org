@@ -23,13 +23,13 @@ Set theory is concerned with collections of things. Our adventure has already pr
 
 We have a collection of items in the shop. The mathematical name for a collection of items is a *set*. Mathmaticians like to assign letters to concepts, because they're lazy, and if they can get away without writing full words, they will. Let's assign the letter S to the set that contains the five items in the shop. Another concept in set theory is that of *membership*. We can say that the teabag is a member of the set S. Again, mathematicians spend a lot of time talking about sets, and members of sets, and they'd rather not keep writing "is a member of", so they use a special symbol \(\in\). It's formal name is *membership symbol*. It comes from the Greek letter Epsilon - \(\varepsilon\). It was actually invented by an Italian mathematican called Giuseppe Peano, in 1889. He was writing a book called /Arithmetices principia nova methodo exposit/ - in Latin. He said the symbol stood for /est/ - which is Latin for "is". It looks like a capital E in English, so I remember it as "Element of".
 
-With this knowledge we can write our first bit of mathematical specification. We can describe the set \(I\) by listing its members between curly braces:
+With this knowledge we can write our first bit of mathematical specification. We can describe the set \(S\) by listing its members between curly braces:
 
 #+begin_math
 S = \{\text{sausage}, \text{cushion}, \text{teabag}, \text{aqualung}, \text{keys}\}
 #+end_math
 
-And we can express the fact that the teabag is a member of\(I\) as follows:
+And we can express the fact that the teabag is a member of \(S\) as follows:
 
 #+begin_math
 \text{teabag} \in S
