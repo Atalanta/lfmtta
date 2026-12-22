@@ -30,7 +30,8 @@ And we can express the fact that the teabag is a member of `S`$ as follows:
 
 Adventure games have a concept known as *inventory* - it basically means the stuff you're currently carrying and/or able to use. In Philosopher's Quest the player starts the game without any items in their inventory.
 
-```
+{line-numbers: false}
+```text
 :INV
 
 You're not holding anything.
