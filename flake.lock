@@ -23,11 +23,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797940453,
-        "narHash": "sha256-GiJIhUjHH5BDVgFHphVWBIgCEugDiLh2xov7bJxmEA4=",
+        "lastModified": 1797952247,
+        "narHash": "sha256-aGppz1gXjouk4EJY1MP4aZIm67xYhDww1LUml0g0btY=",
         "owner": "Atalanta",
         "repo": "org-to-markua",
-        "rev": "634080face03cbb514f6a3eedc853e4c7d2809e3",
+        "rev": "b53d6e29ff607d7b3b5f1d6f872bf6974cbbfe17",
         "type": "github"
       },
       "original": {
