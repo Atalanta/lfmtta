@@ -19,6 +19,7 @@
           packages = [
             org-to-markua.packages.${system}.default
             pkgs.gh
+            pkgs.jq
           ];
         };
       });
