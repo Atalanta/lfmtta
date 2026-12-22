@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+zero=0000000000000000000000000000000000000000
+root=$(git rev-parse --show-toplevel)
+checked=" "
+
+while read -r _ local_oid _ _; do
+  [ "$local_oid" != "$zero" ] || continue
+  case "$checked" in *" $local_oid "*) continue ;; esac
+  checked="$checked$local_oid "
+
+  echo "pre-push: checking the manuscript at ${local_oid:0:7}" >&2
+
+  if ! nix --extra-experimental-features "nix-command flakes" \
+      flake check "git+file://$root?rev=$local_oid" >&2; then
+    echo "pre-push: the manuscript does not build at ${local_oid:0:7}; push refused" >&2
+    exit 1
+  fi
+done
