@@ -71,8 +71,10 @@ Before we leave the shop, let's write down the model of our adventure so far. Th
 The shop is a set of four objects, and those objects are the keys, the cup, the rod, and the aqualung:
 
 ```$
-|S| = 4
+\begin{gathered}
+|S| = 4 \\
 S = \{\text{aqualung}, \text{keys}, \text{cup}, \text{rod}\}
+\end{gathered}
 ```
 
 The player starts the game with no inventory. Inventory is the empty set:
@@ -84,8 +86,10 @@ I = \varnothing
 The game engine asks questions about membership, to determine whether we can use an object. When we attempt to empty the cup, the game checks membership of the cup element against the shop set and the inventory set. The cup belongs to the shop set, but it does not belong to the inventory set:
 
 ```$
-\text{cup} \in S
+\begin{gathered}
+\text{cup} \in S \\
 \text{cup} \notin I
+\end{gathered}
 ```
 
 Because the cup is not in the set `I`$, the game responds to `EMPTY CUP` with "You're not holding that!"
@@ -93,10 +97,12 @@ Because the cup is not in the set `I`$, the game responds to `EMPTY CUP` with "Y
 The game cares about cardinality - only two things may be removed from the shop. If the player picks up the rod and the keys, the game state will be:
 
 ```$
-S = \{\text{aqualung}, \text{cup}\}
-I = \{\text{keys}, \text{rod}\}
-|S| = 2
+\begin{gathered}
+S = \{\text{aqualung}, \text{cup}\} \\
+I = \{\text{keys}, \text{rod}\} \\
+|S| = 2 \\
 |I| = 2
+\end{gathered}
 ```
 
 When the game asks questions, those questions relate to two mathematical signs. The membership symbol `\in`$ gives information to support decisions about whether the player can use an item, and the cardinality bars `|S|`$ give information to support decisions about whether the player can leave the room.
